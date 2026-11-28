@@ -23,5 +23,6 @@
   "invert_dict",
   "reverse_string",
   "valid_parentheses",
-  "group_by"
+  "group_by",
+  "chunk_list"
 ]
