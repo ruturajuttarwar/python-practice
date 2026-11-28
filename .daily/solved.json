@@ -22,5 +22,6 @@
   "roman_to_int",
   "invert_dict",
   "reverse_string",
-  "valid_parentheses"
+  "valid_parentheses",
+  "group_by"
 ]
