@@ -24,5 +24,6 @@
   "reverse_string",
   "valid_parentheses",
   "group_by",
-  "chunk_list"
+  "chunk_list",
+  "rotate_list"
 ]
