@@ -26,5 +26,6 @@
   "group_by",
   "chunk_list",
   "rotate_list",
-  "text_analyzer"
+  "text_analyzer",
+  "is_palindrome"
 ]
