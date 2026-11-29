@@ -27,5 +27,6 @@
   "chunk_list",
   "rotate_list",
   "text_analyzer",
-  "is_palindrome"
+  "is_palindrome",
+  "count_vowels"
 ]
