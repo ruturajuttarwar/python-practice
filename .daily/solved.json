@@ -25,5 +25,6 @@
   "valid_parentheses",
   "group_by",
   "chunk_list",
-  "rotate_list"
+  "rotate_list",
+  "text_analyzer"
 ]
