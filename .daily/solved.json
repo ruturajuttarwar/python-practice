@@ -32,5 +32,6 @@
   "power_of_two",
   "factorial",
   "fizzbuzz",
-  "gcd_lcm"
+  "gcd_lcm",
+  "caesar_cipher"
 ]
