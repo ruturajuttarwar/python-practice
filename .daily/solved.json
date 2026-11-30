@@ -30,5 +30,6 @@
   "is_palindrome",
   "count_vowels",
   "power_of_two",
-  "factorial"
+  "factorial",
+  "fizzbuzz"
 ]
