@@ -1,7 +1,7 @@
 """
 Problem: String Compression
 Category: Strings
-Date: 2026-11-20
+Date: 2026-12-02
 
 Description:
     Implement basic string compression using counts of repeated characters.

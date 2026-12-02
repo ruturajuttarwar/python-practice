@@ -33,5 +33,6 @@
   "factorial",
   "fizzbuzz",
   "gcd_lcm",
-  "caesar_cipher"
+  "caesar_cipher",
+  "compress_string"
 ]
