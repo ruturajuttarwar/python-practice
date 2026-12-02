@@ -34,5 +34,6 @@
   "fizzbuzz",
   "gcd_lcm",
   "caesar_cipher",
-  "compress_string"
+  "compress_string",
+  "insertion_sort"
 ]
