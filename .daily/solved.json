@@ -35,5 +35,6 @@
   "gcd_lcm",
   "caesar_cipher",
   "compress_string",
-  "insertion_sort"
+  "insertion_sort",
+  "matrix_transpose"
 ]
