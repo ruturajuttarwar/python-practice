@@ -1,7 +1,7 @@
 """
 Problem: Binary Search
 Category: Sorting
-Date: 2026-11-25
+Date: 2026-12-04
 
 Description:
     Implement binary search on a sorted list.

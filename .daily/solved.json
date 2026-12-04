@@ -1,5 +1,6 @@
 [
   "remove_duplicates",
   "two_sum",
-  "merge_sorted"
+  "merge_sorted",
+  "binary_search"
 ]
