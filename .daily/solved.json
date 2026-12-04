@@ -2,5 +2,6 @@
   "remove_duplicates",
   "two_sum",
   "merge_sorted",
-  "binary_search"
+  "binary_search",
+  "roman_to_int"
 ]
