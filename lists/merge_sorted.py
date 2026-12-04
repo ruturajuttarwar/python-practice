@@ -1,7 +1,7 @@
 """
 Problem: Merge Sorted Lists
 Category: Lists
-Date: 2026-11-22
+Date: 2026-12-04
 
 Description:
     Merge two sorted lists into one sorted list.

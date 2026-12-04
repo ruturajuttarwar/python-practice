@@ -1,4 +1,5 @@
 [
   "remove_duplicates",
-  "two_sum"
+  "two_sum",
+  "merge_sorted"
 ]
