@@ -4,5 +4,6 @@
   "merge_sorted",
   "binary_search",
   "roman_to_int",
-  "fibonacci"
+  "fibonacci",
+  "gcd_lcm"
 ]
