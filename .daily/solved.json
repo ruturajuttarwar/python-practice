@@ -7,5 +7,6 @@
   "fibonacci",
   "gcd_lcm",
   "power_of_two",
-  "flatten_dict"
+  "flatten_dict",
+  "second_largest"
 ]

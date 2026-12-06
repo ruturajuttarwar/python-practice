@@ -1,7 +1,7 @@
 """
 Problem: Second Largest Element
 Category: Lists
-Date: 2026-11-22
+Date: 2026-12-06
 
 Description:
     Find the second largest element without sorting.
