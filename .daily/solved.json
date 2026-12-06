@@ -5,5 +5,6 @@
   "binary_search",
   "roman_to_int",
   "fibonacci",
-  "gcd_lcm"
+  "gcd_lcm",
+  "power_of_two"
 ]
