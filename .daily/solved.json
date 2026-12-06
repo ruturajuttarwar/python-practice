@@ -6,5 +6,6 @@
   "roman_to_int",
   "fibonacci",
   "gcd_lcm",
-  "power_of_two"
+  "power_of_two",
+  "flatten_dict"
 ]

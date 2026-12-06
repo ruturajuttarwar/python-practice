@@ -1,7 +1,7 @@
 """
 Problem: Flatten Dictionary
 Category: Utility
-Date: 2026-11-23
+Date: 2026-12-06
 
 Description:
     Flatten a nested dictionary with dot-separated keys.
