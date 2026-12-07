@@ -8,5 +8,6 @@
   "gcd_lcm",
   "power_of_two",
   "flatten_dict",
-  "second_largest"
+  "second_largest",
+  "bubble_sort"
 ]

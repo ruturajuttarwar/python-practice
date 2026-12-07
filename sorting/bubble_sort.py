@@ -1,7 +1,7 @@
 """
 Problem: Bubble Sort
 Category: Sorting
-Date: 2026-11-25
+Date: 2026-12-07
 
 Description:
     Implement the bubble sort algorithm.
