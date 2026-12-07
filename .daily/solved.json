@@ -9,5 +9,6 @@
   "power_of_two",
   "flatten_dict",
   "second_largest",
-  "bubble_sort"
+  "bubble_sort",
+  "prime_check"
 ]
