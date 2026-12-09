@@ -1,7 +1,7 @@
 """
 Problem: Selection Sort
 Category: Sorting
-Date: 2026-11-22
+Date: 2026-12-09
 
 Description:
     Implement the selection sort algorithm.

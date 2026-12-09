@@ -10,5 +10,6 @@
   "flatten_dict",
   "second_largest",
   "bubble_sort",
-  "prime_check"
+  "prime_check",
+  "selection_sort"
 ]
