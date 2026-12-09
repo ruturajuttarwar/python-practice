@@ -12,5 +12,6 @@
   "bubble_sort",
   "prime_check",
   "selection_sort",
-  "digit_sum"
+  "digit_sum",
+  "title_case"
 ]
