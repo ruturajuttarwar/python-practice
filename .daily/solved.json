@@ -11,5 +11,6 @@
   "second_largest",
   "bubble_sort",
   "prime_check",
-  "selection_sort"
+  "selection_sort",
+  "digit_sum"
 ]
