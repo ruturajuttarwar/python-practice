@@ -13,5 +13,6 @@
   "prime_check",
   "selection_sort",
   "digit_sum",
-  "title_case"
+  "title_case",
+  "anagram_check"
 ]
