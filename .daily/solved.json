@@ -14,5 +14,6 @@
   "selection_sort",
   "digit_sum",
   "title_case",
-  "anagram_check"
+  "anagram_check",
+  "first_non_repeating"
 ]

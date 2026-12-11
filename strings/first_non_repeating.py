@@ -1,7 +1,7 @@
 """
 Problem: First Non-Repeating Character
 Category: Strings
-Date: 2026-11-24
+Date: 2026-12-11
 
 Description:
     Find the first non-repeating character in a string.
