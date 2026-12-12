@@ -16,5 +16,6 @@
   "title_case",
   "anagram_check",
   "first_non_repeating",
-  "compress_string"
+  "compress_string",
+  "word_frequency"
 ]
