@@ -18,5 +18,6 @@
   "first_non_repeating",
   "compress_string",
   "word_frequency",
-  "count_vowels"
+  "count_vowels",
+  "temperature_converter"
 ]
