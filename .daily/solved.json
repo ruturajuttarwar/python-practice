@@ -17,5 +17,6 @@
   "anagram_check",
   "first_non_repeating",
   "compress_string",
-  "word_frequency"
+  "word_frequency",
+  "count_vowels"
 ]
