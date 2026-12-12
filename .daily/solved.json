@@ -15,5 +15,6 @@
   "digit_sum",
   "title_case",
   "anagram_check",
-  "first_non_repeating"
+  "first_non_repeating",
+  "compress_string"
 ]
