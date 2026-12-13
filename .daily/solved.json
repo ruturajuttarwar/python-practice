@@ -19,5 +19,6 @@
   "compress_string",
   "word_frequency",
   "count_vowels",
-  "temperature_converter"
+  "temperature_converter",
+  "armstrong_number"
 ]
