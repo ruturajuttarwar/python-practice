@@ -22,5 +22,6 @@
   "temperature_converter",
   "armstrong_number",
   "chunk_list",
-  "insertion_sort"
+  "insertion_sort",
+  "group_by"
 ]
