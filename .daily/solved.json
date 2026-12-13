@@ -20,5 +20,6 @@
   "word_frequency",
   "count_vowels",
   "temperature_converter",
-  "armstrong_number"
+  "armstrong_number",
+  "chunk_list"
 ]
