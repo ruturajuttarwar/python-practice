@@ -21,5 +21,6 @@
   "count_vowels",
   "temperature_converter",
   "armstrong_number",
-  "chunk_list"
+  "chunk_list",
+  "insertion_sort"
 ]
