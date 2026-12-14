@@ -23,5 +23,6 @@
   "armstrong_number",
   "chunk_list",
   "insertion_sort",
-  "group_by"
+  "group_by",
+  "valid_parentheses"
 ]
