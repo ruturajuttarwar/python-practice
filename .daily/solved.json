@@ -25,5 +25,6 @@
   "insertion_sort",
   "group_by",
   "valid_parentheses",
-  "reverse_string"
+  "reverse_string",
+  "password_validator"
 ]
