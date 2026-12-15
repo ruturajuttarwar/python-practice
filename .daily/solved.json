@@ -28,5 +28,6 @@
   "reverse_string",
   "password_validator",
   "rotate_list",
-  "invert_dict"
+  "invert_dict",
+  "caesar_cipher"
 ]
