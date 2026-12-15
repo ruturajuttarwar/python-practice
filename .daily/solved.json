@@ -27,5 +27,6 @@
   "valid_parentheses",
   "reverse_string",
   "password_validator",
-  "rotate_list"
+  "rotate_list",
+  "invert_dict"
 ]
