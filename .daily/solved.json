@@ -33,5 +33,6 @@
   "is_palindrome",
   "text_analyzer",
   "fizzbuzz",
-  "factorial"
+  "factorial",
+  "matrix_transpose"
 ]
