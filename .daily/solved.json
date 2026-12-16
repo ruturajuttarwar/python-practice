@@ -31,5 +31,6 @@
   "invert_dict",
   "caesar_cipher",
   "is_palindrome",
-  "text_analyzer"
+  "text_analyzer",
+  "fizzbuzz"
 ]
