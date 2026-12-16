@@ -30,5 +30,6 @@
   "rotate_list",
   "invert_dict",
   "caesar_cipher",
-  "is_palindrome"
+  "is_palindrome",
+  "text_analyzer"
 ]
