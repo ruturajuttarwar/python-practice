@@ -34,5 +34,6 @@
   "text_analyzer",
   "fizzbuzz",
   "factorial",
-  "matrix_transpose"
+  "matrix_transpose",
+  "merge_dicts"
 ]
