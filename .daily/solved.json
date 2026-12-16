@@ -32,5 +32,6 @@
   "caesar_cipher",
   "is_palindrome",
   "text_analyzer",
-  "fizzbuzz"
+  "fizzbuzz",
+  "factorial"
 ]

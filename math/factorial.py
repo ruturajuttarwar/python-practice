@@ -1,7 +1,7 @@
 """
 Problem: Factorial Calculator
 Category: Math
-Date: 2026-11-30
+Date: 2026-12-16
 
 Description:
     Write both iterative and recursive implementations of factorial.
