@@ -4,5 +4,6 @@
   "armstrong_number",
   "roman_to_int",
   "group_by",
-  "valid_parentheses"
+  "valid_parentheses",
+  "invert_dict"
 ]

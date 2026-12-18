@@ -1,7 +1,7 @@
 """
 Problem: Invert Dictionary
 Category: Dicts
-Date: 2026-12-15
+Date: 2026-12-18
 
 Description:
     Swap keys and values of a dictionary.
