@@ -1,7 +1,7 @@
 """
 Problem: Fibonacci Sequence
 Category: Math
-Date: 2026-12-04
+Date: 2026-12-18
 
 Description:
     Return the first n Fibonacci numbers.
