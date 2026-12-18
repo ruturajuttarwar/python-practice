@@ -3,5 +3,6 @@
   "first_non_repeating",
   "armstrong_number",
   "roman_to_int",
-  "group_by"
+  "group_by",
+  "valid_parentheses"
 ]

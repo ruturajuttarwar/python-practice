@@ -1,7 +1,7 @@
 """
 Problem: Valid Parentheses
 Category: Utility
-Date: 2026-12-14
+Date: 2026-12-18
 
 Description:
     Check if a string of parentheses is valid.
