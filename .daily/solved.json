@@ -8,5 +8,6 @@
   "invert_dict",
   "fibonacci",
   "text_analyzer",
-  "second_largest"
+  "second_largest",
+  "temperature_converter"
 ]
