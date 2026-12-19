@@ -6,5 +6,6 @@
   "group_by",
   "valid_parentheses",
   "invert_dict",
-  "fibonacci"
+  "fibonacci",
+  "text_analyzer"
 ]
