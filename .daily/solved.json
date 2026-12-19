@@ -7,5 +7,6 @@
   "valid_parentheses",
   "invert_dict",
   "fibonacci",
-  "text_analyzer"
+  "text_analyzer",
+  "second_largest"
 ]
