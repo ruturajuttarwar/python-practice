@@ -10,5 +10,6 @@
   "text_analyzer",
   "second_largest",
   "temperature_converter",
-  "compress_string"
+  "compress_string",
+  "bubble_sort"
 ]
