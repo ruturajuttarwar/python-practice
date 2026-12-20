@@ -9,5 +9,6 @@
   "fibonacci",
   "text_analyzer",
   "second_largest",
-  "temperature_converter"
+  "temperature_converter",
+  "compress_string"
 ]
