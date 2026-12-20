@@ -11,5 +11,6 @@
   "second_largest",
   "temperature_converter",
   "compress_string",
-  "bubble_sort"
+  "bubble_sort",
+  "insertion_sort"
 ]
