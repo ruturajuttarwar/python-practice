@@ -1,7 +1,7 @@
 """
 Problem: Power of Two
 Category: Math
-Date: 2026-12-06
+Date: 2026-12-21
 
 Description:
     Check if a given number is a power of two using bit manipulation.
