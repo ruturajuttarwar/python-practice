@@ -12,5 +12,6 @@
   "temperature_converter",
   "compress_string",
   "bubble_sort",
-  "insertion_sort"
+  "insertion_sort",
+  "remove_duplicates"
 ]
