@@ -15,5 +15,6 @@
   "insertion_sort",
   "remove_duplicates",
   "title_case",
-  "power_of_two"
+  "power_of_two",
+  "anagram_check"
 ]

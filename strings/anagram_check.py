@@ -1,7 +1,7 @@
 """
 Problem: Anagram Check
 Category: Strings
-Date: 2026-12-11
+Date: 2026-12-21
 
 Description:
     Check if two strings are anagrams of each other.
