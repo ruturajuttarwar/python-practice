@@ -17,5 +17,6 @@
   "title_case",
   "power_of_two",
   "anagram_check",
-  "digit_sum"
+  "digit_sum",
+  "count_vowels"
 ]
