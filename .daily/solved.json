@@ -16,5 +16,6 @@
   "remove_duplicates",
   "title_case",
   "power_of_two",
-  "anagram_check"
+  "anagram_check",
+  "digit_sum"
 ]
