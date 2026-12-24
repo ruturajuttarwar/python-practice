@@ -1,7 +1,7 @@
 """
 Problem: Flatten Nested List
 Category: Lists
-Date: 2026-11-22
+Date: 2026-12-24
 
 Description:
     Flatten a nested list of arbitrary depth.
