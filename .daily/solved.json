@@ -22,5 +22,6 @@
   "flatten_list",
   "flatten_dict",
   "two_sum",
-  "word_frequency"
+  "word_frequency",
+  "prime_check"
 ]

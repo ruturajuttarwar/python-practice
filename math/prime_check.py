@@ -1,7 +1,7 @@
 """
 Problem: Prime Number Check
 Category: Math
-Date: 2026-12-07
+Date: 2026-12-24
 
 Description:
     Check if a number is prime.
