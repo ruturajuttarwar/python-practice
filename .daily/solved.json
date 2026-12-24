@@ -21,5 +21,6 @@
   "count_vowels",
   "flatten_list",
   "flatten_dict",
-  "two_sum"
+  "two_sum",
+  "word_frequency"
 ]
