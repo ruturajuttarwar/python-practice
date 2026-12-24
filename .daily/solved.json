@@ -19,5 +19,6 @@
   "anagram_check",
   "digit_sum",
   "count_vowels",
-  "flatten_list"
+  "flatten_list",
+  "flatten_dict"
 ]
