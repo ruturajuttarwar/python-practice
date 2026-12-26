@@ -23,5 +23,6 @@
   "flatten_dict",
   "two_sum",
   "word_frequency",
-  "prime_check"
+  "prime_check",
+  "caesar_cipher"
 ]
