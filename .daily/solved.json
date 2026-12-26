@@ -25,5 +25,6 @@
   "word_frequency",
   "prime_check",
   "caesar_cipher",
-  "selection_sort"
+  "selection_sort",
+  "merge_sorted"
 ]
