@@ -28,5 +28,6 @@
   "selection_sort",
   "merge_sorted",
   "binary_search",
-  "reverse_string"
+  "reverse_string",
+  "matrix_transpose"
 ]
