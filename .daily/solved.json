@@ -24,5 +24,6 @@
   "two_sum",
   "word_frequency",
   "prime_check",
-  "caesar_cipher"
+  "caesar_cipher",
+  "selection_sort"
 ]
