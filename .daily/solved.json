@@ -27,5 +27,6 @@
   "caesar_cipher",
   "selection_sort",
   "merge_sorted",
-  "binary_search"
+  "binary_search",
+  "reverse_string"
 ]
