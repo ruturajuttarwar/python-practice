@@ -26,5 +26,6 @@
   "prime_check",
   "caesar_cipher",
   "selection_sort",
-  "merge_sorted"
+  "merge_sorted",
+  "binary_search"
 ]
