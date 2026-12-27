@@ -30,5 +30,6 @@
   "binary_search",
   "reverse_string",
   "matrix_transpose",
-  "gcd_lcm"
+  "gcd_lcm",
+  "factorial"
 ]
