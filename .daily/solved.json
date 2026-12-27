@@ -31,5 +31,6 @@
   "reverse_string",
   "matrix_transpose",
   "gcd_lcm",
-  "factorial"
+  "factorial",
+  "is_palindrome"
 ]
