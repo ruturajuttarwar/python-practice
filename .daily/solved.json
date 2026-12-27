@@ -32,5 +32,6 @@
   "matrix_transpose",
   "gcd_lcm",
   "factorial",
-  "is_palindrome"
+  "is_palindrome",
+  "password_validator"
 ]
