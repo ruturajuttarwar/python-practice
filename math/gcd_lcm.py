@@ -1,7 +1,7 @@
 """
 Problem: GCD and LCM
 Category: Math
-Date: 2026-12-05
+Date: 2026-12-27
 
 Description:
     Compute the Greatest Common Divisor and Least Common Multiple.

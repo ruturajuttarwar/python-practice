@@ -29,5 +29,6 @@
   "merge_sorted",
   "binary_search",
   "reverse_string",
-  "matrix_transpose"
+  "matrix_transpose",
+  "gcd_lcm"
 ]
