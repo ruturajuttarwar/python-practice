@@ -1,5 +1,6 @@
 [
   "anagram_check",
   "caesar_cipher",
-  "title_case"
+  "title_case",
+  "remove_duplicates"
 ]
