@@ -1,7 +1,7 @@
 """
 Problem: Check Palindrome
 Category: Strings
-Date: 2026-12-27
+Date: 2026-12-29
 
 Description:
     Check if a given string is a palindrome (case-insensitive).
