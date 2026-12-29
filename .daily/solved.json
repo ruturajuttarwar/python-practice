@@ -2,5 +2,6 @@
   "anagram_check",
   "caesar_cipher",
   "title_case",
-  "remove_duplicates"
+  "remove_duplicates",
+  "matrix_transpose"
 ]
