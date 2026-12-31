@@ -4,5 +4,6 @@
   "title_case",
   "remove_duplicates",
   "matrix_transpose",
-  "is_palindrome"
+  "is_palindrome",
+  "rotate_list"
 ]

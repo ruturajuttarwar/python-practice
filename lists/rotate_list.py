@@ -1,7 +1,7 @@
 """
 Problem: Rotate List
 Category: Lists
-Date: 2026-12-14
+Date: 2026-12-31
 
 Description:
     Rotate a list by k positions to the right.
