@@ -6,5 +6,6 @@
   "matrix_transpose",
   "is_palindrome",
   "rotate_list",
-  "text_analyzer"
+  "text_analyzer",
+  "gcd_lcm"
 ]
