@@ -7,5 +7,6 @@
   "is_palindrome",
   "rotate_list",
   "text_analyzer",
-  "gcd_lcm"
+  "gcd_lcm",
+  "second_largest"
 ]
