@@ -8,5 +8,6 @@
   "rotate_list",
   "text_analyzer",
   "gcd_lcm",
-  "second_largest"
+  "second_largest",
+  "flatten_dict"
 ]
