@@ -10,5 +10,6 @@
   "gcd_lcm",
   "second_largest",
   "flatten_dict",
-  "chunk_list"
+  "chunk_list",
+  "insertion_sort"
 ]
