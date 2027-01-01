@@ -1,7 +1,7 @@
 """
 Problem: Armstrong Number
 Category: Math
-Date: 2026-12-17
+Date: 2027-01-01
 
 Description:
     Check if a number is an Armstrong number.

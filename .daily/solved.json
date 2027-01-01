@@ -11,5 +11,6 @@
   "second_largest",
   "flatten_dict",
   "chunk_list",
-  "insertion_sort"
+  "insertion_sort",
+  "armstrong_number"
 ]
