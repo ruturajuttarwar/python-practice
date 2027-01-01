@@ -1,7 +1,7 @@
 """
 Problem: Chunk List
 Category: Lists
-Date: 2026-12-13
+Date: 2027-01-01
 
 Description:
     Split a list into chunks of a given size.

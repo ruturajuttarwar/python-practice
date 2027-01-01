@@ -9,5 +9,6 @@
   "text_analyzer",
   "gcd_lcm",
   "second_largest",
-  "flatten_dict"
+  "flatten_dict",
+  "chunk_list"
 ]
